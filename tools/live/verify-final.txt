@@ -1,0 +1,7 @@
+paragraphs.AFTER : 3   (was 3 before the fix)
+--- every paragraph, its font and length ---
+  len=81  Name='Vazirmatn'  خانه‌های بزرگ‌تر نمی‌توانم این پاراگراف را در ورد بنویسم و «مثال» را ا...
+  len=83  Name=''  خوبـه است اما ١٢٣ رقم و صبر کن... هنوز درست نشده اند،به نظر من نیاز به...
+  len=1  Name='Aptos'  <CR>
+--- distinct fonts across paragraph 1, char by char ---
+  'Vazirmatn' -> 81 chars

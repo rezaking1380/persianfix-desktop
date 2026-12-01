@@ -1,0 +1,7 @@
+{
+  "name": "com.persianfix.host",
+  "description": "PersianFix Rust native messaging host",
+  "path": "/ABSOLUTE/PATH/TO/persianfix-host",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://YOUR_EXTENSION_ID/"]
+}

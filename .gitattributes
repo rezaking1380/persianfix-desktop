@@ -1,0 +1,32 @@
+# Store LF in the repository, check out platform-native on Windows.
+# Without this, git's autocrlf rewrites every source file on a Windows clone and the
+# first `cargo build` shows a dirty tree before a human has typed anything.
+* text=auto eol=lf
+
+# Windows-only artifacts must keep their own endings.
+*.rc   text eol=crlf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+
+# Never let git touch binary payloads: a mangled woff2 or icon is silent corruption.
+*.woff2 binary
+*.woff  binary
+*.ttf   binary
+*.otf   binary
+*.png   binary
+*.ico   binary
+*.icns  binary
+*.exe   binary
+*.dll   binary
+*.zip   binary
+
+# Line-oriented text that is not source.
+*.svg text
+*.tsv text
+Cargo.lock text
+package-lock.json text
+
+# Deliberately NOT using working-tree-encoding here. The engine source is already UTF-8
+# with Persian literals in comments and tests; that attribute is for working trees that
+# are *not* UTF-8, and applying it to UTF-8 files invites a re-encode that would silently
+# corrupt the very text this project exists to protect.

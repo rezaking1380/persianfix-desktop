@@ -1,0 +1,12 @@
+[package]
+name = "persianfix"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PersianFix command line: fix, convert, stats, font classification"
+
+[dependencies]
+persianfix-core = { path = "../persianfix-core" }
+
+[target.'cfg(windows)'.build-dependencies]
+embed-resource = "3"

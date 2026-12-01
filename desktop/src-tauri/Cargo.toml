@@ -1,0 +1,27 @@
+[package]
+name = "persianfix-app"
+version = "4.0.0"
+description = "Persian typography: engine, cross-app control and per-app fonts"
+authors = ["Reza ngr"]
+edition = "2021"
+
+[lib]
+name = "persianfix_app_lib"
+# rlib only. `cdylib`/`staticlib` exist for the iOS/Android entry points, and this bundle
+# targets Windows (nsis). With the windows-rs metadata pulled in through persianfix-win, a
+# cdylib export table reaches ~94k symbols and GNU ld fails with
+# "export ordinal too large: 94486" (the PE limit is 65535).
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# v3 kept its own hand-written copy of the rules here; v4 depends on the engine instead,
+# so the desktop app, the CLI, the browser host and the service cannot disagree.
+persianfix-core = { path = "../../crates/persianfix-core" }
+persianfix-win = { path = "../../crates/persianfix-win" }

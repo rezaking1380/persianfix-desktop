@@ -1,0 +1,13 @@
+[package]
+name = "persianfix-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Persian typography engine: layout conversion, proofreading, font classification. Dependency-free."
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+# Intentionally empty. The core is linked into the CLI, the native host, the
+# cross-app service and the desktop app; a dependency here is paid for four times.

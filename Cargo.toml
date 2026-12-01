@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/persianfix-core",
+    "crates/persianfix-cli",
+    "crates/persianfix-host",
+    "crates/persianfix-win",
+]
+# The desktop app is built on its own, with the Cargo.lock it shipped. Joining the
+# workspace would force a fresh resolve, and `async-executor 1.14.0` — which the Tauri
+# dependency graph needs and which is the only version cached here — is yanked, so a new
+# resolution cannot select it. Keeping its lock intact is what makes this build offline.
+exclude = ["desktop/src-tauri", "tools"]
+
+[workspace.package]
+version = "4.0.0"
+edition = "2021"
+license = "MIT"
+authors = ["Reza ngr"]
+
+# The engine is hot code on every keystroke and on every clipboard write; keeping
+# overflow checks off matches how the v3 binary was built.
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

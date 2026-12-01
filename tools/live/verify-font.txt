@@ -1,0 +1,5 @@
+FONT.AFTER.Name        : Vazirmatn
+FONT.AFTER.NameFarEast : +Body
+FONT.AFTER.NameOther   : Vazirmatn
+FONT.AFTER.Size        : 12
+SEL.TEXT               : خانه های بزرگ تر نمی توانم این پاراگراف را در ورد بنویسم و "مثال" را امتحان کنم.<CR>

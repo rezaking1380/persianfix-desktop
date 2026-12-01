@@ -1,0 +1,16 @@
+--- current ---
+Name        : Vazirmatn
+NameAscii   : Vazirmatn
+NameOther   : Vazirmatn
+NameFarEast : +Body
+Language    : 9999999
+--- try NameFarEast WITHOUT catch ---
+THREW: Exception from HRESULT: 0x800A16D4
+HRESULT: 0x800A16D4
+--- try the paragraph style route ---
+style = Normal
+STYLE THREW: Exception from HRESULT: 0x800A16D4
+--- final selection state ---
+Name        : Vazirmatn
+NameFarEast : +Body
+NameOther   : Vazirmatn

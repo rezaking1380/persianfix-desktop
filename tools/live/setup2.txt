@@ -1,0 +1,4 @@
+doc            : Document2
+paragraphs.BEFORE : 3
+p1 chars          : 81
+p1 font Name      : 

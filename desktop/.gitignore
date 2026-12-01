@@ -1,0 +1,6 @@
+node_modules
+dist
+src-tauri/target
+# tauri-build regenerates these on every build; committing them is 320 KB of churn
+# that changes with the Tauri version, not with anything a human wrote.
+src-tauri/gen/

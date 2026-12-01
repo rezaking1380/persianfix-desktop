@@ -1,0 +1,8 @@
+=== document text (read back independently) ===
+خانه‌های بزرگ‌تر نمی‌توانم این پاراگراف را در ورد بنویسم و «مثال» را امتحان کنم.خوبـه است اما ١٢٣ رقم و صبر کن... هنوز درست نشده اند،به نظر من نیاز به بررسی دارد.<CR><CR>
+
+=== per-run font of paragraph 1 ===
+p1 font Name      : 
+p1 font NameOther : 
+p1 language       : 9999999
+p2 font Name      : Aptos

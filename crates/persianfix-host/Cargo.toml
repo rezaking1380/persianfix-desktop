@@ -1,0 +1,17 @@
+[package]
+name = "persianfix-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PersianFix browser native messaging host"
+
+[dependencies]
+persianfix-core = { path = "../persianfix-core" }
+serde_json = "1"
+
+[[bin]]
+name = "persianfix-host"
+path = "src/main.rs"
+
+[target.'cfg(windows)'.build-dependencies]
+embed-resource = "3"

@@ -1,0 +1,45 @@
+chars in p1: 163
+--- font per character (first 40) ---
+  [1] 'خ' Name=Vazirmatn Other=Vazirmatn
+  [2] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [3] 'ن' Name=Vazirmatn Other=Vazirmatn
+  [4] 'ه' Name=Vazirmatn Other=Vazirmatn
+  [5] '‌' Name=Vazirmatn Other=Vazirmatn
+  [6] 'ه' Name=Vazirmatn Other=Vazirmatn
+  [7] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [8] 'ی' Name=Vazirmatn Other=Vazirmatn
+  [9] ' ' Name=Vazirmatn Other=Vazirmatn
+  [10] 'ب' Name=Vazirmatn Other=Vazirmatn
+  [11] 'ز' Name=Vazirmatn Other=Vazirmatn
+  [12] 'ر' Name=Vazirmatn Other=Vazirmatn
+  [13] 'گ' Name=Vazirmatn Other=Vazirmatn
+  [14] '‌' Name=Vazirmatn Other=Vazirmatn
+  [15] 'ت' Name=Vazirmatn Other=Vazirmatn
+  [16] 'ر' Name=Vazirmatn Other=Vazirmatn
+  [17] ' ' Name=Vazirmatn Other=Vazirmatn
+  [18] 'ن' Name=Vazirmatn Other=Vazirmatn
+  [19] 'م' Name=Vazirmatn Other=Vazirmatn
+  [20] 'ی' Name=Vazirmatn Other=Vazirmatn
+  [21] '‌' Name=Vazirmatn Other=Vazirmatn
+  [22] 'ت' Name=Vazirmatn Other=Vazirmatn
+  [23] 'و' Name=Vazirmatn Other=Vazirmatn
+  [24] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [25] 'ن' Name=Vazirmatn Other=Vazirmatn
+  [26] 'م' Name=Vazirmatn Other=Vazirmatn
+  [27] ' ' Name=Vazirmatn Other=Vazirmatn
+  [28] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [29] 'ی' Name=Vazirmatn Other=Vazirmatn
+  [30] 'ن' Name=Vazirmatn Other=Vazirmatn
+  [31] ' ' Name=Vazirmatn Other=Vazirmatn
+  [32] 'پ' Name=Vazirmatn Other=Vazirmatn
+  [33] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [34] 'ر' Name=Vazirmatn Other=Vazirmatn
+  [35] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [36] 'گ' Name=Vazirmatn Other=Vazirmatn
+  [37] 'ر' Name=Vazirmatn Other=Vazirmatn
+  [38] 'ا' Name=Vazirmatn Other=Vazirmatn
+  [39] 'ف' Name=Vazirmatn Other=Vazirmatn
+  [40] ' ' Name=Vazirmatn Other=Vazirmatn
+
+--- distinct font groups ---
+  Name='Vazirmatn' Other='Vazirmatn'  -> chars: خانه‌های بزرگ‌تر نمی‌توانم این پاراگراف 
